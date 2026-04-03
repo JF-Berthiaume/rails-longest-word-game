@@ -1,0 +1,12 @@
+<h1>Games#score</h1>
+<p>Find me in app/views/games/score.html.erb</p>
+
+<% if @result == :valid %>
+  <p>✅ Good Job ! Mot valide ! Score : <%= @word.length %> points</p>
+<% elsif @result == :invalid_word %>
+  <p>❌ This word doesn't exist.</p>
+<% else %>
+  <p>⛔ The word can't work, sorry bad guy.</p>
+<% end %>
+
+<%= link_to "Play again", new_path %>
